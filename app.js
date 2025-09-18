@@ -12,4 +12,10 @@ git restore
 
 */
 
+/*
+git clone
+git pull
+
+*/
+
 
